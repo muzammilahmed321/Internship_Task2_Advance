@@ -1,0 +1,58 @@
+STUDYRAG - IMPORTANT COMPUTER SCIENCE TOPICS
+
+SORTING
+- Bubble Sort
+- Selection Sort
+- Insertion Sort
+- Merge Sort
+- Quick Sort
+
+DATA STRUCTURES
+- Arrays
+- Linked Lists
+- Stacks
+- Queues
+- Trees
+- Graphs
+
+HASHING
+- Hash functions
+- Hash tables
+- Hash collisions
+- Chaining
+- Open addressing
+
+PYTHON
+- Variables and data types
+- Conditional statements
+- Loops
+- Functions
+- Lists
+- Tuples
+- Sets
+- Dictionaries
+- Classes and objects
+- Exception handling
+
+DATABASE MANAGEMENT SYSTEMS
+- DBMS
+- Relational databases
+- Tables
+- Primary keys
+- Foreign keys
+- SQL
+- SELECT, INSERT, UPDATE, DELETE
+- JOIN
+- Normalization
+- Transactions
+
+SAMPLE QUESTIONS
+1. What is a stack?
+2. What is a queue?
+3. How does hashing work?
+4. What is the difference between a list and dictionary in Python?
+5. What is a primary key?
+6. What is a foreign key?
+7. What is a database JOIN?
+8. Explain merge sort.
+9. What is normalization?
